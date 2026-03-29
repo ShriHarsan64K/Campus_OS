@@ -1,0 +1,591 @@
+{
+  "metadata": {
+    "source": "SRMIST Official Website + Academic Handbook 2025-26",
+    "last_updated": "2026-03-01",
+    "version": "2.0"
+  },
+  "academic_calendar": [
+    {
+      "event": "Odd Semester Begins",
+      "date": "2026-07-01",
+      "category": "academic"
+    },
+    {
+      "event": "Last Date for Fee Payment",
+      "date": "2026-07-31",
+      "category": "admin"
+    },
+    {
+      "event": "Internal Assessment 1",
+      "date": "2026-08-15",
+      "category": "exam"
+    },
+    {
+      "event": "Mid-Term Examinations",
+      "date_start": "2026-09-15",
+      "date_end": "2026-09-20",
+      "category": "exam"
+    },
+    {
+      "event": "Internal Assessment 2",
+      "date": "2026-10-10",
+      "category": "exam"
+    },
+    {
+      "event": "Last Date to Withdraw from Courses",
+      "date": "2026-10-25",
+      "category": "admin"
+    },
+    {
+      "event": "End Semester Examinations",
+      "date_start": "2026-11-20",
+      "date_end": "2026-11-30",
+      "category": "exam"
+    },
+    {
+      "event": "Odd Semester Result Declaration",
+      "date": "2026-12-20",
+      "category": "academic"
+    },
+    {
+      "event": "Even Semester Begins",
+      "date": "2027-01-03",
+      "category": "academic"
+    },
+    {
+      "event": "Even Semester Fee Deadline",
+      "date": "2027-01-31",
+      "category": "admin"
+    },
+    {
+      "event": "Internal Assessment 3",
+      "date": "2027-02-10",
+      "category": "exam"
+    },
+    {
+      "event": "Internal Assessment 4",
+      "date": "2027-03-15",
+      "category": "exam"
+    },
+    {
+      "event": "Even Semester End Exams",
+      "date_start": "2027-04-15",
+      "date_end": "2027-04-30",
+      "category": "exam"
+    },
+    {
+      "event": "Summer Vacation",
+      "date_start": "2027-05-01",
+      "date_end": "2027-06-30",
+      "category": "academic"
+    }
+  ],
+  "departments": [
+    {
+      "name": "Department of Computing Technologies",
+      "code": "DCT",
+      "location": "Tech Park, Kattankulathur",
+      "hod": "Dr. Rajkumar (HOD)",
+      "contact_email": "dct@srmist.edu.in",
+      "phone": "Ext. 1234",
+      "programs": [
+        "B.Tech CSE",
+        "B.Tech CSE (AI/ML)",
+        "B.Tech CSE (IoT)",
+        "M.Tech CSE",
+        "Ph.D CSE"
+      ],
+      "labs": [
+        "AI Lab",
+        "Cloud Lab",
+        "Cybersecurity Lab",
+        "Programming Lab"
+      ]
+    },
+    {
+      "name": "Department of Data Science and Business Systems",
+      "code": "DSBS",
+      "location": "Tech Park, Kattankulathur",
+      "contact_email": "dsbs@srmist.edu.in",
+      "programs": [
+        "B.Tech Data Science & Business Systems",
+        "M.Tech Data Science"
+      ],
+      "labs": [
+        "Data Analytics Lab",
+        "Business Intelligence Lab"
+      ]
+    },
+    {
+      "name": "Department of Networking and Communications",
+      "code": "NWC",
+      "location": "Tech Park, Kattankulathur",
+      "contact_email": "nwc@srmist.edu.in",
+      "programs": [
+        "B.Tech Networking and Communications"
+      ],
+      "labs": [
+        "Networking Lab (TP-203)",
+        "Wireless Lab"
+      ]
+    },
+    {
+      "name": "Department of Artificial Intelligence and Machine Learning",
+      "code": "AIML",
+      "location": "Tech Park, Kattankulathur",
+      "contact_email": "aiml@srmist.edu.in",
+      "programs": [
+        "B.Tech AI & ML",
+        "M.Tech AI"
+      ],
+      "labs": [
+        "AI Research Lab (TP-401)",
+        "Deep Learning Lab"
+      ]
+    },
+    {
+      "name": "Department of Electronics and Communication Engineering",
+      "code": "ECE",
+      "location": "Tech Park, Kattankulathur",
+      "contact_email": "ece@srmist.edu.in",
+      "programs": [
+        "B.Tech ECE",
+        "B.Tech ECE (VLSI)",
+        "B.Tech ECE (Embedded Systems)",
+        "M.Tech VLSI"
+      ],
+      "labs": [
+        "Electronics Lab (TP-301)",
+        "VLSI Lab",
+        "Signal Processing Lab",
+        "IoT Lab (TP-305)"
+      ]
+    },
+    {
+      "name": "Department of Electrical and Electronics Engineering",
+      "code": "EEE",
+      "location": "University Building, Kattankulathur",
+      "contact_email": "eee@srmist.edu.in",
+      "programs": [
+        "B.Tech EEE",
+        "M.Tech Power Systems"
+      ],
+      "labs": [
+        "Power Electronics Lab",
+        "Control Systems Lab"
+      ]
+    },
+    {
+      "name": "Department of Mechanical Engineering",
+      "code": "MECH",
+      "location": "University Building, Kattankulathur",
+      "contact_email": "mech@srmist.edu.in",
+      "programs": [
+        "B.Tech Mechanical",
+        "B.Tech Mechanical (Automotive)",
+        "M.Tech Manufacturing"
+      ],
+      "labs": [
+        "Mechanical Workshop",
+        "CAD/CAM Lab",
+        "Thermal Lab",
+        "Robotics Lab"
+      ]
+    },
+    {
+      "name": "Department of Civil Engineering",
+      "code": "CIVIL",
+      "location": "University Building, Kattankulathur",
+      "contact_email": "civil@srmist.edu.in",
+      "programs": [
+        "B.Tech Civil",
+        "M.Tech Structural Engineering"
+      ],
+      "labs": [
+        "Structural Lab",
+        "Survey Lab",
+        "Environmental Lab"
+      ]
+    },
+    {
+      "name": "Department of Aerospace Engineering",
+      "code": "AERO",
+      "location": "Tech Park, Kattankulathur",
+      "contact_email": "aero@srmist.edu.in",
+      "programs": [
+        "B.Tech Aerospace Engineering"
+      ],
+      "labs": [
+        "Aerodynamics Lab",
+        "Propulsion Lab",
+        "Wind Tunnel"
+      ]
+    },
+    {
+      "name": "Department of Biotechnology",
+      "code": "BT",
+      "location": "University Building, Kattankulathur",
+      "contact_email": "biotech@srmist.edu.in",
+      "programs": [
+        "B.Tech Biotechnology",
+        "M.Tech Biotechnology",
+        "Ph.D Biotechnology"
+      ],
+      "labs": [
+        "Molecular Biology Lab",
+        "Fermentation Lab",
+        "Bioinformatics Lab"
+      ]
+    },
+    {
+      "name": "Department of Genetic Engineering",
+      "code": "GE",
+      "location": "University Building, Kattankulathur",
+      "contact_email": "ge@srmist.edu.in",
+      "programs": [
+        "B.Tech Genetic Engineering",
+        "M.Tech Genetic Engineering"
+      ],
+      "labs": [
+        "Genomics Lab",
+        "Cell Biology Lab"
+      ]
+    },
+    {
+      "name": "Department of Biomedical Engineering",
+      "code": "BME",
+      "location": "University Building, Kattankulathur",
+      "contact_email": "bme@srmist.edu.in",
+      "programs": [
+        "B.Tech Biomedical Engineering",
+        "M.Tech Biomedical"
+      ],
+      "labs": [
+        "Medical Instrumentation Lab",
+        "Biomaterials Lab"
+      ]
+    },
+    {
+      "name": "Department of Chemical Engineering",
+      "code": "CHEM",
+      "location": "University Building, Kattankulathur",
+      "contact_email": "chem@srmist.edu.in",
+      "programs": [
+        "B.Tech Chemical Engineering"
+      ],
+      "labs": [
+        "Process Control Lab",
+        "Heat Transfer Lab",
+        "Reaction Engineering Lab"
+      ]
+    },
+    {
+      "name": "Department of Mathematics",
+      "code": "MATH",
+      "location": "University Building, Kattankulathur",
+      "contact_email": "math@srmist.edu.in",
+      "programs": [
+        "B.Sc Mathematics",
+        "M.Sc Mathematics",
+        "Ph.D Mathematics"
+      ],
+      "labs": []
+    },
+    {
+      "name": "Department of Physics",
+      "code": "PHY",
+      "location": "University Building, Kattankulathur",
+      "contact_email": "physics@srmist.edu.in",
+      "programs": [
+        "B.Sc Physics",
+        "M.Sc Physics",
+        "Ph.D Physics"
+      ],
+      "labs": [
+        "Advanced Physics Lab",
+        "Optics Lab"
+      ]
+    },
+    {
+      "name": "Department of Chemistry",
+      "code": "CHEM_SCI",
+      "location": "University Building, Kattankulathur",
+      "contact_email": "chemistry@srmist.edu.in",
+      "programs": [
+        "B.Sc Chemistry",
+        "M.Sc Chemistry",
+        "Ph.D Chemistry"
+      ],
+      "labs": [
+        "Organic Chemistry Lab",
+        "Analytical Lab"
+      ]
+    },
+    {
+      "name": "Department of Management Studies",
+      "code": "MBA",
+      "location": "Management Block, Kattankulathur",
+      "contact_email": "mba@srmist.edu.in",
+      "programs": [
+        "MBA (Business Administration)",
+        "MBA (Hospital Management)",
+        "BBA"
+      ],
+      "labs": [
+        "Business Simulation Lab",
+        "Finance Lab"
+      ]
+    },
+    {
+      "name": "Department of Architecture",
+      "code": "ARCH",
+      "location": "Architecture Block, Kattankulathur",
+      "contact_email": "arch@srmist.edu.in",
+      "programs": [
+        "B.Arch",
+        "M.Arch"
+      ],
+      "labs": [
+        "Design Studio",
+        "Model Making Lab"
+      ]
+    }
+  ],
+  "hostel_rules": {
+    "visiting_hours": "9:00 AM to 6:00 PM",
+    "visitor_policy": "Visitors must register at security desk with valid ID. Prior permission from warden required.",
+    "gate_timings": "IN: By 9:00 PM on weekdays, 10:00 PM on weekends.",
+    "mess_timings": {
+      "breakfast": "7:30 AM – 9:00 AM",
+      "lunch": "12:00 PM – 2:00 PM",
+      "dinner": "7:00 PM – 9:00 PM"
+    },
+    "prohibited_items": "Electrical appliances (heaters, induction stoves), alcohol, smoking",
+    "warden_contact": "hostel@srmist.edu.in"
+  },
+  "examination_rules": {
+    "attendance_requirement": "Minimum 75% attendance in each subject to appear for end semester exam.",
+    "detention_threshold": "Students below 65% attendance are detained.",
+    "supplementary_exam": "Available for students with valid medical reasons. Apply within 7 days of original exam.",
+    "supplementary_schedule": "January and June every year.",
+    "hall_ticket": "Download from student portal 1 week before exams. Mandatory for entry.",
+    "malpractice": "Zero tolerance. Results cancelled and disciplinary action taken.",
+    "grace_marks": "Up to 5 grace marks per subject for students short by less than 5 marks."
+  },
+  "library": {
+    "timings": {
+      "weekdays": "8:00 AM – 10:00 PM",
+      "saturday": "8:00 AM – 8:00 PM",
+      "sunday": "10:00 AM – 6:00 PM"
+    },
+    "physical_books": "200,000+ volumes",
+    "digital_resources": [
+      "IEEE Xplore",
+      "Springer",
+      "ACM Digital Library",
+      "Elsevier ScienceDirect",
+      "Taylor & Francis"
+    ],
+    "ebook_access": "Login to library portal at https://library.srmist.edu.in with student ID",
+    "book_loan_period": "14 days for UG students, 30 days for PG/Research students",
+    "max_books": "UG: 3 books at a time, PG: 5 books",
+    "fine": "₹2 per book per day after due date",
+    "contact": "library@srmist.edu.in | Extension: 1234",
+    "book_renewal": {
+      "procedure": "Log in to library portal at https://library.srmist.edu.in → My Account → Borrowed Books → Click Renew",
+      "renewals_allowed": "Maximum 2 renewals per book",
+      "renewal_period": "7 days per renewal",
+      "online_renewal": "Available 24/7 via library portal",
+      "counter_renewal": "Library counter during working hours",
+      "auto_renewal": "Not available — must be done manually before due date",
+      "overdue_books": "Cannot be renewed online — visit counter with fine payment",
+      "note": "Renewal not allowed if another student has reserved the same book"
+    },
+    "borrowing_procedure": {
+      "steps": [
+        "Search book in OPAC at https://library.srmist.edu.in",
+        "Note the call number and shelf location",
+        "Collect book from shelf",
+        "Present at circulation counter with student ID card",
+        "Book issued for 14 days (UG) or 30 days (PG/Research)"
+      ],
+      "online_reservation": "Reserve books online via library portal — collect within 2 days",
+      "inter_library_loan": "Available for research scholars — contact library@srmist.edu.in"
+    }
+  },
+  "placements": {
+    "tpo_contact": "placement@srmist.edu.in",
+    "location": "Admin Block, Ground Floor",
+    "minimum_cgpa": "6.5 for most companies, 7.0 for top-tier companies",
+    "eligible_semester": "After completing 6 semesters (3rd year)",
+    "drive_season": "October to March",
+    "top_recruiters": [
+      "TCS",
+      "Infosys",
+      "Wipro",
+      "Cognizant",
+      "Amazon",
+      "Google",
+      "Microsoft",
+      "Zoho"
+    ]
+  },
+  "facilities": {
+    "sports": {
+      "facilities": [
+        "Cricket Ground",
+        "Basketball Courts",
+        "Tennis Courts",
+        "Swimming Pool",
+        "Gymnasium",
+        "Badminton Courts"
+      ],
+      "timings": "6:00 AM – 8:00 PM"
+    },
+    "medical": {
+      "location": "University Building, Ground Floor",
+      "timings": "9:00 AM – 5:00 PM (weekdays)",
+      "emergency": "24/7 Emergency services available",
+      "contact": "health@srmist.edu.in"
+    },
+    "canteen": {
+      "main_canteen_timings": "7:30 AM – 9:00 PM",
+      "options": "Multiple canteens across campus including vegetarian, non-vegetarian, and special diet options"
+    },
+    "wifi": {
+      "network_name": "SRM-Student",
+      "coverage": "All academic buildings, hostels, and common areas",
+      "login": "Use student ID and portal password",
+      "issues_contact": "itsupport@srmist.edu.in"
+    }
+  },
+  "scholarships": {
+    "merit_scholarship": "Top 10% of students each semester based on CGPA",
+    "application": "Apply through student portal by 15th of first month each semester",
+    "sports_quota": "Available for national/state level sports achievers",
+    "minority_scholarship": "Available for eligible students under government schemes"
+  },
+  "fee_structure": {
+    "payment_deadline_odd": "July 31",
+    "payment_deadline_even": "January 31",
+    "late_fine": "₹500 per day after deadline",
+    "payment_modes": "Online via student portal, DD, Net Banking",
+    "fee_portal": "https://www.srmist.edu.in/fee"
+  },
+  "courses_by_department": {
+    "CSE": {
+      "semester_1": [
+        "Engineering Mathematics I",
+        "Engineering Physics",
+        "Programming in C",
+        "Digital Electronics",
+        "Engineering Graphics"
+      ],
+      "semester_2": [
+        "Engineering Mathematics II",
+        "Engineering Chemistry",
+        "Data Structures",
+        "Computer Organization",
+        "Environmental Science"
+      ],
+      "semester_3": [
+        "Discrete Mathematics",
+        "Design & Analysis of Algorithms",
+        "Database Management Systems",
+        "Operating Systems",
+        "Computer Networks"
+      ],
+      "semester_4": [
+        "Theory of Computation",
+        "Software Engineering",
+        "Microprocessors",
+        "Probability & Statistics",
+        "Elective I"
+      ],
+      "semester_5": [
+        "Machine Learning",
+        "Cloud Computing",
+        "Compiler Design",
+        "Elective II",
+        "Mini Project"
+      ],
+      "semester_6": [
+        "Deep Learning",
+        "Distributed Systems",
+        "Information Security",
+        "Elective III",
+        "Project I"
+      ],
+      "semester_7": [
+        "Natural Language Processing",
+        "Blockchain Technology",
+        "Elective IV",
+        "Project II",
+        "Internship"
+      ],
+      "semester_8": [
+        "Project III (Final Year)",
+        "Professional Ethics",
+        "Elective V"
+      ]
+    },
+    "ECE": {
+      "semester_1": [
+        "Engineering Mathematics I",
+        "Engineering Physics",
+        "Basic Electronics",
+        "C Programming",
+        "Engineering Graphics"
+      ],
+      "semester_3": [
+        "Signals and Systems",
+        "Electronic Circuits",
+        "Digital Signal Processing",
+        "Analog Communication",
+        "Electromagnetics"
+      ],
+      "semester_5": [
+        "VLSI Design",
+        "Microcontrollers",
+        "Wireless Communication",
+        "Embedded Systems",
+        "Elective I"
+      ],
+      "semester_7": [
+        "IoT Systems",
+        "Image Processing",
+        "RF Engineering",
+        "Elective III",
+        "Project"
+      ]
+    },
+    "MECH": {
+      "semester_1": [
+        "Engineering Mathematics I",
+        "Engineering Physics",
+        "Engineering Graphics",
+        "Workshop Practice"
+      ],
+      "semester_3": [
+        "Thermodynamics",
+        "Fluid Mechanics",
+        "Strength of Materials",
+        "Manufacturing Technology"
+      ],
+      "semester_5": [
+        "Machine Design",
+        "Heat Transfer",
+        "CAD/CAM",
+        "Industrial Engineering",
+        "Elective I"
+      ],
+      "semester_7": [
+        "Robotics",
+        "Finite Element Analysis",
+        "Project Management",
+        "Elective III",
+        "Project"
+      ]
+    }
+  }
+}

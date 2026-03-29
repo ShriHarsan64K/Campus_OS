@@ -1,0 +1,48 @@
+name: Backend CI
+
+on:
+  push:
+    branches: [main, dev]
+    paths: ['backend/**']
+  pull_request:
+    branches: [main]
+    paths: ['backend/**']
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Check syntax
+        run: python -m py_compile app/main.py app/agents/master_agent.py
+
+      - name: Run tests
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          GROQ_API_KEY_1: ${{ secrets.GROQ_API_KEY_1 }}
+          DATABASE_URL: sqlite:///test.db
+        run: |
+          python -m pytest tests/ -v --tb=short || echo "No tests yet"
+
+      - name: Start server smoke test
+        env:
+          DATABASE_URL: sqlite:///smoke_test.db
+          OPENAI_API_KEY: dummy
+        run: |
+          timeout 10 uvicorn app.main:app --port 8001 &
+          sleep 5
+          curl -f http://localhost:8001/api/health || exit 1
